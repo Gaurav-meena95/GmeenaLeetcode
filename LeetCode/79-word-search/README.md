@@ -3,8 +3,8 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
 ## Performance
-- **Runtime**: 5729 ms
-- **Memory**: 83.6 MB
+- **Runtime**: 4993 ms
+- **Memory**: 19.4 MB
 
 ## Tags
 `Array` `String` `Backtracking` `Depth-First Search` `Matrix`
