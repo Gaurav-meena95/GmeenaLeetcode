@@ -2,15 +2,11 @@ class Solution:
     def exist(self, board: list[list[str]], word: str) -> bool:
         n = len(board)
         m = len(board[0])
-        curr = []
         def fn(i,j,idx):
             if idx == len(word):
                 return True
             if i < 0 or j < 0 or i >= n or j >= m or board[i][j] == '#' or board[i][j] != word[idx]:
-                return
-            if len(word) == curr and  ''.join(curr) == word:
-                return True
-            curr.append(board[i][j])
+                return False
             temp  = board[i][j]
             board[i][j] = '#'
             found = (
