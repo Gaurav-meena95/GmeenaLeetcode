@@ -3,8 +3,8 @@
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen)
 
 ## Performance
-- **Runtime**: N/A
-- **Memory**: N/A
+- **Runtime**: 64 ms
+- **Memory**: 29 MB
 
 ## Tags
 `Array` `Sliding Window`
