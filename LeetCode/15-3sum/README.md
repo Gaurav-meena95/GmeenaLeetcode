@@ -3,8 +3,8 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
 ## Performance
-- **Runtime**: 580 ms
-- **Memory**: 22.9 MB
+- **Runtime**: 592 ms
+- **Memory**: 23 MB
 
 ## Tags
 `Array` `Two Pointers` `Sorting`
