@@ -18,14 +18,12 @@ class Solution:
             curr = nums[swap_indx]
             nums[swap_indx] = nums[gola_index]
             nums[gola_index] = curr
-            # nums[gola_index], nums[swap_indx] = nums[swap_indx], nums[gola_index]
         l = gola_index  + 1
         r = n-1
         while  l < r:
             curr = nums[l]
             nums[l] = nums[r]
             nums[r] = curr
-            # nums[l], nums[r] = nums[r], nums[l]
             l += 1
             r -= 1
         return nums
