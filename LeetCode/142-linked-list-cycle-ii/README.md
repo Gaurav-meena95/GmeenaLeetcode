@@ -3,7 +3,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
 ## Performance
-- **Runtime**: 53 ms
+- **Runtime**: 51 ms
 - **Memory**: 22.8 MB
 
 ## Tags
