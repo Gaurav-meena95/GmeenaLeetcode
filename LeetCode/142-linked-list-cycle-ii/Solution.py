@@ -15,4 +15,4 @@ class Solution:
                 return temp
             s.add(temp)
             temp = temp.next
-        return None
+        return temp
