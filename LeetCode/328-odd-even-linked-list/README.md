@@ -4,7 +4,7 @@
 
 ## Performance
 - **Runtime**: 0 ms
-- **Memory**: 20.9 MB
+- **Memory**: 20.8 MB
 
 ## Tags
 `Linked List`
