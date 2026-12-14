@@ -1,4 +1,4 @@
-# [Scored](https://www.codechef.com/DSAMONDAY033/problems/CELEB)
+# [Scored](https://www.codechef.com/DSAMONDAY033/problems/CELEB?tab=submissions)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
