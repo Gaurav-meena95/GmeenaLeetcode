@@ -1,27 +1,17 @@
 def fn(n,mat):
-    if n <= 1:
-        return 1
-    arr = []
-    for i in range(n):
-        for j in range(n):
-            if i == j:
+    if n == 1:
+        return 0
+    for c in range(n):
+        is_celebrity = True
+        for i in range(n):
+            if i == c:
                 continue
-            if mat[i][j] == '1':
-                # for c in range()
-                arr.append([i,j])
-    
-    m = len(arr)
-    count = [0] *( m + 1)
-    for u,v in arr:
-        count[u] -= 1
-        count[v] += 1
-    ans = -1
-    p = len(count)
-    for i in range(p):
-        if count[i] == p-1:
-            ans = i
-    return ans
-        
+            if mat[i][c] != '1' or mat[c][i] != '0':
+                is_celebrity = False
+                break
+        if is_celebrity:
+            return c
+    return -1
     
     
     
