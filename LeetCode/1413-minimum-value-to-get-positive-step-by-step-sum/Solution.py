@@ -1,15 +1,8 @@
 class Solution:
     def minStartValue(self, nums: list[int]) -> int:
-        n = len(nums)
-        # l = max(nums)
-        # h = l * n
-        for i in range(1,10**5):
-            curr = i
-            found = True
-            for j in nums:
-                curr += j
-                if curr <=0:
-                    found = False
-                    break
-            if found:
-                return i
+        curr = 0
+        mini = 0
+        for i in nums:
+            curr += i
+            mini = min(curr,mini)
+        return max(1,1-mini)
