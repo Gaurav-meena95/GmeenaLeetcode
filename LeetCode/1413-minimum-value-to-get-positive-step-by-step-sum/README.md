@@ -3,8 +3,8 @@
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen)
 
 ## Performance
-- **Runtime**: 6 ms
-- **Memory**: 19.3 MB
+- **Runtime**: 0 ms
+- **Memory**: 19.1 MB
 
 ## Tags
 `Array` `Prefix Sum`
