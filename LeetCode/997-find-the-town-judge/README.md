@@ -3,7 +3,7 @@
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen)
 
 ## Performance
-- **Runtime**: 8 ms
+- **Runtime**: 10 ms
 - **Memory**: 22.4 MB
 
 ## Tags
