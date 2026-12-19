@@ -3,8 +3,8 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
 ## Performance
-- **Runtime**: 112 ms
-- **Memory**: 20.9 MB
+- **Runtime**: 116 ms
+- **Memory**: 20.8 MB
 
 ## Tags
 `Array` `Hash Table` `Divide and Conquer` `Tree` `Binary Tree`
