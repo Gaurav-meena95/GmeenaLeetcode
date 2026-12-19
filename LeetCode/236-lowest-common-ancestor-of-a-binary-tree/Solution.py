@@ -9,14 +9,14 @@ class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
         def fn(root):
             if not root:
-                return
-            if root ==  p or root == q:
+                return 
+            if root == p or root == q:
                 return root
             leftN = fn(root.left)
             rightN = fn(root.right)
-            if  leftN and  rightN:
+            if leftN and rightN:
                 return root
-            if leftN == None:
+            if not leftN:
                 return rightN
             else:
                 return leftN
