@@ -3,8 +3,8 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange)
 
 ## Performance
-- **Runtime**: 131 ms
-- **Memory**: 49.1 MB
+- **Runtime**: 141 ms
+- **Memory**: 49 MB
 
 ## Tags
 `Tree` `Depth-First Search` `Binary Tree` `Binary Lifting` `Lowest Common Ancestor`
