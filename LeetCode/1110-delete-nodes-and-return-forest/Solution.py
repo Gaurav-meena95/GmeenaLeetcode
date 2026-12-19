@@ -21,7 +21,7 @@ class Solution:
                 return None
             return root
 
-        remaining_root  = fn(root)
-        if remaining_root:
-            ans.append(remaining_root)
+        fn(root)
+        if root.val not in s:
+            ans.append(root)
         return ans
