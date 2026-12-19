@@ -6,22 +6,19 @@
 #         self.right = right
 class Solution:
     def buildTree(self, preorder: list[int], inorder: list[int]) -> TreeNode | None:
-        n = len(preorder)
         idx = [0]
-        def fn(idx,start,end):
-            if start > end:
-                return
+        def fn(idx,s,e):
+            if s > e:
+                return 
             rootval = preorder[idx[0]]
-            
-            mid = start
-            for j in range(start,end+1):
-                if inorder[j] == rootval:
-                    print(inorder[j])
+            mid = s
+            for j in range(s,e+1):
+                if rootval == inorder[j]:
                     mid = j
                     break
             idx[0] += 1
             root = TreeNode(rootval)
-            root.left = fn(idx,start,mid -1)
-            root.right = fn(idx,mid + 1, end)
+            root.left = fn(idx,s,mid-1)
+            root.right = fn(idx,mid + 1,e)
             return root
-        return fn(idx,0,n-1)
+        return fn(idx,0,len(preorder)-1)
